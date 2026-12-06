@@ -1,0 +1,156 @@
+{
+  "v": 12,
+  "name": "Day7-JSONPlaceholder-API",
+  "folders": [],
+  "requests": [
+    {
+      "v": "17",
+      "endpoint": "https://jsonplaceholder.typicode.com/posts/1",
+      "name": "Activity A - Get Single Post",
+      "params": [],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "fbc94db2-2aea-426b-9d80-9d437ab8088b"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://jsonplaceholder.typicode.com/posts",
+      "name": "Activity B - Filter Posts by User (GET)",
+      "params": [
+        {
+          "key": "userId",
+          "value": "1",
+          "active": true,
+          "description": ""
+        }
+      ],
+      "headers": [],
+      "method": "GET",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "3fb2abc1-ee39-455a-ba25-6f8d6718b6ae"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://jsonplaceholder.typicode.com/posts",
+      "name": "Activity C - Create Post (POST)",
+      "params": [],
+      "headers": [],
+      "method": "POST",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"title\": \"My first API request\",\n  \"body\": \"Practising POST with JSONPlaceholder\",\n  \"userId\": 1\n}"
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "b395a7aa-efb6-4410-9885-473989d5c55c"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://jsonplaceholder.typicode.com/posts/1",
+      "name": "Activity D - Update Post (PUT)",
+      "params": [],
+      "headers": [],
+      "method": "PUT",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"id\": 1,\n  \"title\": \"Updated title\",\n  \"body\": \"I practised updating a resource.\",\n  \"userId\": 1\n}"
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "f4424f12-a790-4004-bf2b-5b99898d0ac3"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://jsonplaceholder.typicode.com/posts/1",
+      "name": "Activity E - Partial Update (PATCH)",
+      "params": [],
+      "headers": [],
+      "method": "PATCH",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": "application/json",
+        "body": "{\n  \"title\": \"Only the title is changed\"\n}"
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "e5f9d29a-0479-407e-8fb3-f1501b891b24"
+    },
+    {
+      "v": "17",
+      "endpoint": "https://jsonplaceholder.typicode.com/posts/1",
+      "name": "Activity F - Delete Post (DELETE)",
+      "params": [],
+      "headers": [],
+      "method": "DELETE",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "preRequestScript": "",
+      "testScript": "",
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {},
+      "description": null,
+      "id": "1766ef46-e664-4571-9b81-b27b30db0065"
+    }
+  ],
+  "headers": [],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "variables": [],
+  "description": "",
+  "preRequestScript": "",
+  "testScript": "",
+  "id": "coll_mxblaj1b_45dc97f9-b398-4a97-8d78-d17d96fac9c8"
+}
