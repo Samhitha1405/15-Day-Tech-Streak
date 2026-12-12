@@ -1,0 +1,9 @@
+services:
+  task-manager:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: task-manager-api
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
