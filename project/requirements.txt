@@ -1,0 +1,11 @@
+torch
+transformers
+sentence-transformers
+accelerate
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+safetensors
