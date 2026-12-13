@@ -1,0 +1,42 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Model weights and downloaded checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+models/
+checkpoints/
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
