@@ -1,0 +1,15 @@
+id,language,answer,generated_tokens,ended_with_eos,reached_limit,latency_seconds,model,prompt_version,max_new_tokens,decoding
+Q003,English,The chemical formula for water is H2O.,11,True,False,0.381,Qwen/Qwen2.5-1.5B-Instruct,original_baseline_prompt,256,greedy
+Q003,Telugu,నీటి రసాయన సూత్రం (Nernst Equation) ఎందుకొని ఒక ప్రభుత్వ కాల్చరిక సూత్రంగా ఉంది. ఇది గౌడ్డెషన్ నీటి విశ్లేషణంలో అధికారంగా ఉంది. ఈ సూత్రం దృష్టి లో తెలియబడిన ప్రభుత్వ కాల్చరిక సమాధానం అనేది �,256,False,True,9.051,Qwen/Qwen2.5-1.5B-Instruct,original_baseline_prompt,256,greedy
+Q003,Hindi,"रासायनिक सूत्र (Chemical Equation) पानी के लिए आम तौर पर इस प्रकार होता है:
+
+2H₂O → 2H₂ + O₂
+
+यह सूत्र बताता है कि पानी के अभिक्रिया में दो गुणवत्ताओं (H₂O) को दो गुणवत्ताओं (H₂ और O₂) विभाजित करता है।
+
+इस सूत्र का मतलब है कि पानी के अभिक्रिया में दो गुणवत्ताओं की आधी घटक होती हैं।
+
+यह सूत्र उच्च धातुओं के �",256,False,True,9.003,Qwen/Qwen2.5-1.5B-Instruct,original_baseline_prompt,256,greedy
+Q003,Tamil,"நீரின் வேதியியல் வாய்ப்பாடு (Neural Network) ஒரு மக்கள் அணி தொழில் ஆற்றல் உருவமான சூழல் ஆகும். இது ஒரு போன்ற முக்கிய அணியின் மையம் மற்றும் அணியின் மூலம் பெற்ற போன்ற பிரதமர் விளையாட்டுப் பெயர் என்று அழைக்கப்படுகிறது.
+
+நீரின் வேதியியல் வாய்ப்பாடு போ",256,False,True,8.148,Qwen/Qwen2.5-1.5B-Instruct,original_baseline_prompt,256,greedy

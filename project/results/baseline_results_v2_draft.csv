@@ -1,0 +1,209 @@
+id,intent,domain,language,question,reference,model_answer,latency_seconds
+Q001,password_reset,technology,English,How can I reset my password?,Use the password reset option and follow the verification steps.,"To reset your password, follow these general steps:
+
+1. **Check Your Email**: Most websites will send an email to your registered email address with instructions on how to reset your password.
+
+2. **Visit Website**: Go directly to the website where you need to reset your password.
+
+3. **Enter Username or Email**: Enter either your username or email address associated with your account.
+
+4. **Follow Instructions**: Follow any prompts provided by the site to reset your password. This might involve clicking on a link sent to your email or entering a code received via text message.
+
+5. **Set New Password**: Create a new password that meets their security requirements (usually at least 8 characters long).
+
+6. **Verify Changes**: Some sites may require you",4.964
+Q001,password_reset,technology,Telugu,నా పాస్‌వర్డ్‌ను ఎలా రీసెట్ చేయాలి?,Use the password reset option and follow the verification steps.,నాకు పాస్‌వర్డ్‌ను ఎలా రీసెట్ చేయాలి తాజంగా కొన్ని విద్యార్థులు మరియు అన్ని దృష్టిలో ఉన్న నాకు ఒక భాగం,5.597
+Q001,password_reset,technology,Hindi,मैं अपना पासवर्ड कैसे रीसेट कर सकता हूँ?,Use the password reset option and follow the verification steps.,"यहाँ आपको एक उदाहरण के लिए बताया गया है:
+
+1. दबाकर इस वेबसाइट को चलाएं।
+
+2. नीचे ""Forgot Password?"" और फिर ""Reset"" को खुला करें।
+
+3. तब आप जानकारी भेजने के लिए अपनी वेबसाइट ID और फो",4.85
+Q001,password_reset,technology,Tamil,எனது கடவுச்சொல்லை எவ்வாறு மீட்டமைப்பது?,Use the password reset option and follow the verification steps.,எனக்கு இரண்டாம் நிலையில் தெரியும் ஒரு போது அவள் கடவுச்சொல்லை மீட்டமைப்பது உண்ணாள். இது போது போது கடவுச்சொல்லை மீட்டமைப்பது உண்ணாள்.,5.3
+Q002,machine_learning,education,English,What is machine learning?,Machine learning is a field of AI where systems learn patterns from data.,"Machine learning is a subset of artificial intelligence that involves developing algorithms and statistical models to enable computer systems to learn from data without being explicitly programmed. The goal is to allow computers to improve their performance on specific tasks over time by analyzing patterns or making predictions based on input data.
+
+Key aspects of machine learning include:
+
+1. Supervised Learning: Using labeled training data to train models.
+2. Unsupervised Learning: Analyzing unlabeled data to find hidden patterns or correlations.
+3. Reinforcement Learning: Training agents to make decisions through trial and error, receiving rewards for successful actions.
+4. Deep Learning: A subfield using neural networks with multiple layers to model complex relationships between inputs and outputs.
+
+Machine learning has applications in various fields such as image recognition",5.205
+Q002,machine_learning,education,Telugu,మెషిన్ లెర్నింగ్ అంటే ఏమిటి?,Machine learning is a field of AI where systems learn patterns from data.,"మెషిన్ లెర్నింగ్ ఎందుకంటే ఒక ప్రత్యేక సాధనం, కాబట్టి నిజహారణంలో ఉండవచ్చు. ఈ విషయం తీసుకోవడం దృశ్యం",4.988
+Q002,machine_learning,education,Hindi,मशीन लर्निंग क्या है?,Machine learning is a field of AI where systems learn patterns from data.,मशीन लर्निंग (Machine Learning) एक विशेष प्रणाली है जो इतिहास में गणितीय और ऑब्जेक्टव संस्कृति के बीच अलग-अलग दृष्टिकोणों को उपयोग करके आधुनिक रूप से डेटा विचार को खोजने औ,5.693
+Q002,machine_learning,education,Tamil,இயந்திரக் கற்றல் என்றால் என்ன?,Machine learning is a field of AI where systems learn patterns from data.,இந்திரக் கற்றல் இரண்டு போது முடிவு செய்யப்படும் ஒரு பொருள் அல்லது உருவாக்கப்படும் ஒரு போது முடிவு செய்யப்படும் ஒரு பொருள் அல்லது இரண்டு போது �,4.846
+Q003,water_formula,general_knowledge,English,What is the chemical formula of water?,The chemical formula of water is H2O.,The chemical formula for water is H2O.,0.351
+Q003,water_formula,general_knowledge,Telugu,నీటి రసాయన సూత్రం ఏమిటి?,The chemical formula of water is H2O.,నీటి రసాయన సూత్రం (Nernst Equation) ఎందుకొని ఒక ప్రభుత్వ కాల్చరిక సూత్రంగా ఉంది. ఇది గౌడ్డెషన్ నీటి విశ్లేషణంలో అధిక,4.884
+Q003,water_formula,general_knowledge,Hindi,पानी का रासायनिक सूत्र क्या है?,The chemical formula of water is H2O.,"रासायनिक सूत्र (Chemical Equation) पानी के लिए आम तौर पर इस प्रकार होता है:
+
+2H₂O → 2H₂ + O₂
+
+यह सूत्र बताता है कि पानी के अभिक्रिया में दो गुणवत्ताओं (H₂O) को दो गुणवत्ताओं (H₂ और O₂) वि�",5.656
+Q003,water_formula,general_knowledge,Tamil,நீரின் வேதியியல் வாய்ப்பாடு என்ன?,The chemical formula of water is H2O.,நீரின் வேதியியல் வாய்ப்பாடு (Neural Network) ஒரு மக்கள் அணி தொழில் ஆற்றல் உருவமான சூழல் ஆகும். இது ஒரு போன்ற முக்கிய அணியின் மையம் மற்றும் அணியின் மூலம,4.734
+Q004,photosynthesis,science,English,What is photosynthesis?,Photosynthesis is the process by which green plants use sunlight to make food.,"Photosynthesis is a process used by plants, algae, and some bacteria to convert light energy into chemical energy stored in glucose or other organic compounds. This process occurs primarily in the chloroplasts of plant cells, where they contain pigments like chlorophyll that absorb sunlight.
+During photosynthesis, water molecules (H2O) split apart, releasing oxygen as a byproduct. Carbon dioxide (CO2), which is taken from the air through stomata on leaves, combines with this hydrogen to form glucose (C6H12O6). The overall equation for photosynthesis can be written as:
+6 CO2 + 6 H2O + light energy → C6H12O6 + 6 O2
+This process not",5.343
+Q004,photosynthesis,science,Telugu,కిరణజన్య సంయోగక్రియ అంటే ఏమిటి?,Photosynthesis is the process by which green plants use sunlight to make food.,కిరణజన్య సంయోగక్రియ (Kiranjan Conjugation) ఎందుకున్న పదాల వచ్చు ఉపఖాతం కావున్న ఒక భాషా లో ఉపఖాతం తెలియబడించారు. ఈ ఉపఖాత�,5.171
+Q004,photosynthesis,science,Hindi,प्रकाश संश्लेषण क्या है?,Photosynthesis is the process by which green plants use sunlight to make food.,"प्रकाश संश्लेषण एक प्रकाश के विकास को निर्मिति करने की एक महत्वपूर्ण अवधारणा है। इसमें दो चरण होते हैं:
+
+1. प्रकाश उत्पादन: जब एक बड़ा गुणवत्ता आदर्श भार और धारा क",4.831
+Q004,photosynthesis,science,Tamil,ஒளிச்சேர்க்கை என்றால் என்ன?,Photosynthesis is the process by which green plants use sunlight to make food.,"""ஒளிச்சேர்க்கை"" என்பது தமிழ் மொழியில் ""உணவு விட நீர்"" என்று அறியப்படுகிறது. இது தமிழ் ஆய்வு மற்றும் நீர் போன்ற உணவு என்று அறியப்படுகிறது.",5.62
+Q005,internet,technology,English,What is the internet?,The internet is a global network connecting computers and devices.,"The Internet is a global system of interconnected computer networks that use various protocols to communicate with each other. It allows people all over the world to access information from around the globe through websites, emails, instant messaging, social media platforms, and more. The term ""Internet"" typically refers to the public network infrastructure, while ""World Wide Web"" (WWW) or simply ""web"" often refers specifically to the publicly accessible part of the Internet where most content is stored on servers and accessed via web browsers.",3.363
+Q005,internet,technology,Telugu,ఇంటర్నెట్ అంటే ఏమిటి?,The internet is a global network connecting computers and devices.,"""ఇంటర్నెట్"" ఎందుకొనసాగరం ""ప్రభుత్వంలో ఉన్న క్రిష్ణాలు"" ని వచ్చింది. ఈ శీర్షణాలు ఒక దృష్టి లో తీసుకోవ",4.821
+Q005,internet,technology,Hindi,इंटरनेट क्या है?,The internet is a global network connecting computers and devices.,"इंटरनेट एक सामान्य विद्युत-संचालन (Internet) है। इसे अपनी जगह पर बड़ी समूहों की गणना करने के लिए उपयोग किया जाता है। इंटरनेट में आधुनिक डेटा, संदेश, फायदे और विभिन्न",5.775
+Q005,internet,technology,Tamil,இணையம் என்றால் என்ன?,The internet is a global network connecting computers and devices.,இணையம் இது சில்லியப் பட்டியின் ஒரு முக்கியம் ஆகும். இது வீழ்ந்த அறிவியல் மற்றும் உருவாக்கப்பட்ட முக்கியமாகும். இது சில்லியப் பட்டியின் மூன்றாவது,4.859
+Q006,cybersecurity,technology,English,What is cybersecurity?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.","Cybersecurity refers to the practice of protecting systems, networks, and programs from digital attacks or threats. It involves using various technologies, processes, and policies to safeguard against unauthorized access, data breaches, malware infections, and other cyber threats.
+
+Key aspects of cybersecurity include:
+
+1. **Risk Management**: Identifying potential vulnerabilities and assessing their impact.
+2. **Access Control**: Ensuring that only authorized individuals have access to sensitive information.
+3. **Data Encryption**: Protecting data at rest and in transit with encryption techniques.
+4. **Firewalls and Intrusion Detection Systems (IDS)**: Monitoring network traffic for suspicious activity.
+5. **Antivirus Software**: Detecting and removing malicious software from computers and devices.
+6. **Patch Management**:",4.804
+Q006,cybersecurity,technology,Telugu,సైబర్ భద్రత అంటే ఏమిటి?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.","సైబర్ భద్రతాను ""ప్రధాని"" ఎంచివోటంగా విశ్లేషణం కాయి. ఇది ఒక దృష్టి నిర్ణయం, జీవనం మరియు ఆఫ్రికా తీసుక",5.717
+Q006,cybersecurity,technology,Hindi,साइबर सुरक्षा क्या है?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.","साइबर सुरक्षा एक महत्वपूर्ण प्रणाली होती है जो आम तौर पर अनेक उपकरणों से बनी होती है। इसमें चिन्हित रूप से फाइटर, डिस्ट्रिप्शन ऑफ डिमाग्ड (DOD), और दृश्य भविष्�",4.829
+Q006,cybersecurity,technology,Tamil,சைபர் பாதுகாப்பு என்றால் என்ன?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.","""சைபர் பாதுகாப்பு"" இந்தியாவில் முக்கியமான ஒரு சொற்களாகும். அது வடகிழக்க ஆண்டு உருவாக்கப்பட்ட பாதுகாப்பு என்று அழைக்கப்படுகிறது. இது போது �",5.009
+Q007,cloud_computing,technology,English,What is cloud computing?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.","Cloud computing refers to the delivery of computing services over the internet (""the cloud"")--such as storage, servers, databases, software, and processing, on demand at an agreed-upon rate. It allows users to access resources (e.g., applications, data) from anywhere with an Internet connection. Cloud computing can be categorized into three types: Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS).",3.704
+Q007,cloud_computing,technology,Telugu,క్లౌడ్ కంప్యూటింగ్ అంటే ఏమిటి?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.","క్లౌడ్ కంప్యూటింగ్ (Kollywood) ఎందుకొన్న సహాయంతో వివరణాలు:
+
+1. నాణ్యత: భారతదేశంలోని ఒక దృష్టి చేయబడుతుంది.
+
+2. ఉదా�",4.727
+Q007,cloud_computing,technology,Hindi,क्लाउड कंप्यूटिंग क्या है?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.","क्लाउड कंप्यूटिंग एक सुरक्षित और अनुमोदनीय प्रणाली है जो विभिन्न प्रकार के कंप्यूटर सेवाओं को इस्तेमाल करती है। इसमें आधुनिक डेटा संचालन, फ़िल्म ऑफ डेटा (Big Data), गे�",4.81
+Q007,cloud_computing,technology,Tamil,கிளவுட் கம்ப்யூட்டிங் என்றால் என்ன?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.","""கிளவுட் கம்ப்யூட்டிங்"" இது சண்டையாளர் மற்றும் விரிவாக்கும் தொழில்நுட்ப அமெரிக்காவில் உள்ள ஒரு போதுப்பீர் மற்றும் போதுப்பீர் போர்த்தொழில்",5.527
+Q008,database,technology,English,What is a database?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.","A database is a structured collection of data that can be accessed, updated, and managed by computer systems. It serves as an organized repository for storing, retrieving, and manipulating information. Databases allow users to store large amounts of data efficiently and provide tools for querying and analyzing this data.
+
+Key components of databases include:
+
+1. **Data Models**: These define how data should be stored and related. Common models include relational (e.g., SQL), object-oriented, and NoSQL.
+2. **Tables**: Represent rows and columns of data, where each row corresponds to a record or entity, and each column represents a specific attribute or field.
+3. **Indexes**: Used to speed up searches within tables.
+4. **Queries**: Allow users to retrieve",4.679
+Q008,database,technology,Telugu,డేటాబేస్ అంటే ఏమిటి?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.",డేటాబేస్ (Data Base) ఎందుకంటే ఒక పరిష్కరణ వివిధంగా ఉన్న కోటాలు నియంత్రించడానికి ఆశీహాయి. ఈ వివిధం దృష్టికి �,5.29
+Q008,database,technology,Hindi,डेटाबेस क्या होता है?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.","डेटाबेस एक संरचना होती है जिसमे प्रयोगशाला में डेटा उपलब्ध होती है। इसका अर्थ है ""दुनिया का वह संरचना""। इसका उपयोग निम्नलिखित होता है:
+
+1. डेटा संरख्या: डेटाबेस दु",5.248
+Q008,database,technology,Tamil,தரவுத்தளம் என்றால் என்ன?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.",தரவுத்தளம் (Tamil Nadu) இந்தியாவில் போட்டியின் மூன்றாவது வகுப்பு ஆண்கள் அறிவிக்கப்பட்டது. இது சீனாவில் உள்ள ஒரு பொருளங்கள் மற்றும் பொருளங்கள் மையம,4.762
+Q009,api,technology,English,What is an API?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.","An API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate with each other. It acts as a bridge between two programs, enabling them to exchange data or functionality seamlessly.
+
+Here are some key points about APIs:
+
+1. Purpose: The main purpose of an API is to enable communication between different systems, allowing developers to integrate new features into existing applications without having to rewrite code from scratch.
+
+2. Types:
+   - Web APIs: Used for web-based services.
+   - Command-line interfaces (CLI): For command-line tools.
+   - Object-oriented programming languages: For integrating libraries or frameworks.
+
+3. Benefits:
+   - Simplifies development by reducing the need for custom coding.
+   - Facilitates collaboration",5.643
+Q009,api,technology,Telugu,API అంటే ఏమిటి?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.","""API"" ఎంతో ""Application Programming Interface"" నాకా వచ్చబడిందని కలిగి ఉంది. ఈ పరిష్కరం ఒక సీఎంటెక్టర్ (Software Engineering) లో తెలియజబి రెండు గుర్తించాలి:
+
+1. ప్",4.951
+Q009,api,technology,Hindi,API क्या है?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.","API अर्थात ""Application Programming Interface"" हे संस्कृतीय विज्ञान में एक उपकरण होता है। इसका अर्थ है कि यह एक समृद्ध और सुविधाजनक रूप से बनाया गया एक संबंध या फ़ंक्शन होता है जो एक संगठन के",4.738
+Q009,api,technology,Tamil,API என்றால் என்ன?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.","""API"" என்பது ""Application Programming Interface"" இல் மீண்டும் அழைக்கப்படுகிறது. இது ஒரு பயன்பாட்டியில் ஒரு பயன்பாட்டின் உள்ள செயற்பாடு விழுக்கு தொடர்ந்து வைத்து விரும்பும் பயன",5.695
+Q010,gravity,science,English,What is gravity?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,"Gravity is a fundamental force of nature that attracts all objects with mass towards each other. It is responsible for keeping us on the ground when we stand or walk, causing planets to orbit around stars, and giving rise to tides in oceans. Gravity acts between any two masses and follows an inverse square law, meaning its strength decreases as the distance between the masses increases.",2.338
+Q010,gravity,science,Telugu,గురుత్వాకర్షణ అంటే ఏమిటి?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,"గురుత్వాకర్షణ (Gurutva) ఎందుకున్న ప్రభుత్వం కార్యం నుండి ఒక సహజ విద్యార్థి ఉంది. ఈ ప్రభుత్వం గురుత్వాలు, ఆధార",4.8
+Q010,gravity,science,Hindi,गुरुत्वाकर्षण क्या है?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,गुरुत्वाकर्षण अनेक महत्त्वपूर्ण राजनीतिक और संस्थागत प्रक्रियाओं को निर्धारित करता है। इसे बहुत समय लगाए जाते हैं और उसे दो शब्दों में भी व्यक्त किया जा सकता है,5.652
+Q010,gravity,science,Tamil,ஈர்ப்பு விசை என்றால் என்ன?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,"""ஈர்ப்பு விசை"" இது மகளியில் ""AIDS"" என்றும் அழைக்கப்படுகிறது. AIDS என்பது ஒரு தொழில்நுட்ப உறுப்பு ஆனது போது பெண்மணி மற்றும் பெண்மணிகளின் பெயர் பெற்ற �",4.781
+Q011,evaporation,science,English,What is evaporation?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.","Evaporation is the process by which liquid water changes into vapor or gas form. It occurs when molecules at the surface of a liquid gain enough energy to break free from the liquid phase and enter the air as water vapor. This process can be influenced by various factors such as temperature, humidity, wind speed, and the presence of impurities like dust or salt.
+
+The rate of evaporation depends on several conditions:
+1. Temperature: Higher temperatures increase the kinetic energy of water molecules, making them more likely to evaporate.
+2. Humidity: High humidity levels reduce the amount of water vapor that can exist in the air at any given time, slowing down evaporation.
+3. Wind: Increased airflow speeds up the movement of water molecules near the surface",4.7
+Q011,evaporation,science,Telugu,బాష్పీభవనం అంటే ఏమిటి?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.",బాష్పీభవనం ఎందుకొని ఒక సహజ విశ్లేషణంగా కార్యకరమైన ఉత్థానం నుండి తెలియబడించారో బాధ్యంగా గుర్తించార�,5.752
+Q011,evaporation,science,Hindi,वाष्पीकरण क्या है?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.",वाष्पीकरण एक महत्वपूर्ण प्रक्रिया है जो आंशिक रूप से अनुसंधान और उद्देश्य के लिए बनाया गया है। इसमें एक चीज़ को अपने वास्तविक रूप से भिन्न रूपों को घटाने �,4.767
+Q011,evaporation,science,Tamil,ஆவியாதல் என்றால் என்ன?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.",ஆவியாதல் இரண்டாம் உலகப் போரின் முழுவது நடவடிக்கையாகும். அது 1947-2007 ஆண்டுகளுக்கும் சூறாச்சரிய வடகிழக்கு தொடர்பு மற்றும் இதுவே முன்னேற்றம் �,5.107
+Q012,human_heart,science,English,What is the main function of the human heart?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.",The main function of the human heart is to pump blood throughout the body. It acts as a muscular pump that contracts rhythmically to force oxygenated blood from the lungs into the arteries and deoxygenated blood back to the lungs for re-oxygenation. This continuous cycle ensures that all parts of the body receive the necessary nutrients and oxygen they need to function properly.,3.07
+Q012,human_heart,science,Telugu,మానవ హృదయం యొక్క ప్రధాన పని ఏమిటి?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.","మానవ హృదయం యొక్క ప్రధాన పని అతను స్వీకరణ కోసం వచ్చబడింది. ఇది ఒక భాగం, జీవితంలో తెలియబడింది. ఈ పని ద్వారా మా",4.791
+Q012,human_heart,science,Hindi,मानव हृदय का मुख्य कार्य क्या है?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.",मानव हृदय का मुख्य कार्य अपने संसाधनों की प्रतिक्रिया और विशेषताएँ को उपलब्ध करना है। इसका आधारभूत गुण है कि हृदय जीवन के लिए बहुत ही महत्वपूर्ण है। इसका कार्य नि�,4.747
+Q012,human_heart,science,Tamil,மனித இதயத்தின் முக்கிய செயல்பாடு என்ன?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.",மனித இதயத்தின் முக்கிய செயல்பாடு அவர்களில் வழங்கப்பட்ட நிறுவனத்தை உறுதி செய்து வேண்டும் ஒரு செயல் மற்றும் இதுவே மனித இதயத்தின் முக்கிய செயல்ப,5.78
+Q013,solar_system,science,English,What is the solar system?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.","The Solar System consists of the Sun and all objects gravitationally bound to it, including planets, moons, asteroids, comets, and other small particles. It orbits around the center of mass of the Milky Way galaxy. The eight major planets in our Solar System are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. These planets orbit the Sun while smaller bodies like asteroids and comets also move within this vast space.",2.922
+Q013,solar_system,science,Telugu,సౌర వ్యవస్థ అంటే ఏమిటి?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.",సౌర వ్యవస్థ ఎందుకొన్న ప్రతిష్ఠాన్ని కలిగి ఉంటుంది. ఈ ప్రతిష్ఠాన్ని నిజహారణ చేయడానికి ఆధారాలు లో ఒకటి,4.771
+Q013,solar_system,science,Hindi,सौर मंडल क्या है?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.","सौर मंडल भारतीय प्रणालिकों में सबसे बड़ा और सबसे विशिष्ट एक निर्माण प्रणाली है। इसमें दोनों अंग्रेजी और भारतीय गणितज्ञों ने 1802 में खुद को आश्रय दिया था।
+
+इस प्रण",5.705
+Q013,solar_system,science,Tamil,சூரியக் குடும்பம் என்றால் என்ன?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.","""சூரியக் குடும்பம்"" இது சூரிய வளி மற்றும் தொழில் அணியை நிரப்பிக்க ஒரு போது உள்ள ஒரு குடும்பம் ஆகும். இது சூரிய வளியின் முக்கிய அணியை நிரப்பிக்க",4.814
+Q014,renewable_energy,general_knowledge,English,What is renewable energy?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.","Renewable energy refers to sources of power that can be replenished naturally on human timescales, unlike fossil fuels which take millions of years to form. Examples include solar, wind, hydroelectric, geothermal, and biomass energy. These resources are sustainable because they do not deplete over time and can be harnessed without causing environmental harm or contributing significantly to climate change. The use of renewables helps reduce greenhouse gas emissions and dependence on non-renewable energy sources.",3.087
+Q014,renewable_energy,general_knowledge,Telugu,పునరుత్పాదక శక్తి అంటే ఏమిటి?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.",పునరుత్పాదక శక్తి ఎందుకోవడం వల్ల ఒక సహజ ఉత్థానంగా కాయించబడుతుంది. ఈ శక్తి దృష్టి నిర్ణయించడం లో తెలియబడ,5.731
+Q014,renewable_energy,general_knowledge,Hindi,नवीकरणीय ऊर्जा क्या है?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.","नवीकरणीय ऊर्जा (Renewable Energy) में सबसे प्रमुख विभाजनों के लिए निम्नलिखित हैं:
+
+1. चाँद उत्पादन: इसमें चाँद के गुफाओं को बढ़ावा रखने और उपयोग करने का फैसला किया जाता है।",4.775
+Q014,renewable_energy,general_knowledge,Tamil,புதுப்பிக்கத்தக்க ஆற்றல் என்றால் என்ன?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.","இந்த மொழியில் ""புதுப்பிக்கத்தக்க"" என்பது இரண்டாம் உயர்வின் அளவு என்று செய்யப்படுகிறது. இது ஒரு போது போது ஏற்பட்ட புது மற்றும் பூச்சியத்தை விளை",4.896
+Q015,pollution,general_knowledge,English,What is pollution?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.","Pollution refers to the introduction of contaminants into the environment that can harm living organisms or disrupt natural processes. These contaminants include solid waste, water pollutants, air pollutants, noise pollution, light pollution, electromagnetic radiation, and more.
+
+There are several types of pollution:
+
+1. Air Pollution: This occurs when harmful substances enter the atmosphere, leading to smog, acid rain, and other environmental issues.
+2. Water Pollution: Pollutants from industrial activities, agricultural runoff, and sewage contaminate rivers, lakes, and oceans, affecting aquatic life and human health.
+3. Soil Pollution: Chemicals, heavy metals, and pesticides leach into soil, harming plants and animals that live there.
+4. Noise Pollution: Excessive sound levels from vehicles",5.623
+Q015,pollution,general_knowledge,Telugu,కాలుష్యం అంటే ఏమిటి?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.",కాలుష్యం (Kalaasham) ఎందుకున్న పరిశీలన సహాయంగా ఉంది. ఈ విధము కాలుష్యం నిర్వహించడానికి ఆఫ్ దృష్టితో గొప్పబ,4.771
+Q015,pollution,general_knowledge,Hindi,प्रदूषण क्या है?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.","प्रदूषण एक महत्वपूर्ण संस्कृति और जातीय प्रविधि होती है। इसे अनेक रूपों में दर्शाया जा सकता है:
+
+1. आधुनिक उद्यम: नए उद्योगों, बजटों और विभाजनों के लिए खोजे �",5.36
+Q015,pollution,general_knowledge,Tamil,மாசுபாடு என்றால் என்ன?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.","""மாசுபாடு"" இது செவ்வழிகள் மற்றும் தமிழ் பொருள் ""மாசுபாடு"". அது ஒரு நகரம் மற்றும் உயர்வை வழங்குவதற்கு உண்டு. இது போர்த்தொடரில் ஏற்பட்ட நகரமாகு",5.2
+Q016,water_cycle,general_knowledge,English,What is the water cycle?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.","The water cycle, also known as the hydrological cycle or water cycle process, is a continuous movement of water on, above, and below the surface of the Earth. It includes several key processes:
+
+1. **Evaporation**: Water from oceans, lakes, rivers, and other bodies of water changes into vapor due to heat from the sun.
+
+2. **Condensation**: As this water vapor rises and cools, it turns back into liquid form (clouds).
+
+3. **Precipitation**: When clouds become too heavy with water, they release it as rain, snow, sleet, or hail.
+
+4. **Collection**: The precipitation falls to the ground where it collects in bodies of water like rivers, lakes, and oceans.
+
+5",4.792
+Q016,water_cycle,general_knowledge,Telugu,జల చక్రం అంటే ఏమిటి?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.","జల చక్రం ఎందుకోవడానికపొడవె ఒక సంఖ్య విభజనంగా ఉంది. ఈ కాబట్టి, జల చక్రం నుండి గురించి తీసుకోవడం లేదా దీని మ",5.799
+Q016,water_cycle,general_knowledge,Hindi,जल चक्र क्या है?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.",जल चक्र (Hydroelectric power plant) एक पानी से खोजे गए विद्युत उपयोग करने के लिए बनाया जाता है। इसमें धारा का आंदोलन शामिल होता है और इससे विद्युत खोजा जाता है। इसका महत्वपूर्ण अ,4.723
+Q016,water_cycle,general_knowledge,Tamil,நீர் சுழற்சி என்றால் என்ன?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.","""நீர் சுழற்சி"" இது மகளியில் ""Nirjara"" என்பவர்கள் அமைத்தது. இது ஒரு வடிவ உணவு ஆகும், இந்த உணவில் போன்ற மூன்று பகுதிகள் உள்ளன:
+
+1. பொருள் போன்ற உணவு (प",4.797
+Q017,algorithm,education,English,What is an algorithm?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,"An algorithm is a well-defined procedure or set of rules to solve a specific problem or perform a particular task. It consists of a sequence of steps that must be followed in order to arrive at a solution. Algorithms can be used for various purposes such as sorting data, searching for information, encryption, and many other computational tasks.
+
+Algorithms are fundamental concepts in computer science and have applications in almost every field where computers are used. They provide a systematic way to break down complex problems into manageable parts and implement solutions efficiently. Understanding algorithms is crucial for developing software programs, analyzing data processing systems, and designing efficient algorithms for solving real-world problems.",5.004
+Q017,algorithm,education,Telugu,అల్గారిథమ్ అంటే ఏమిటి?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,అల్గారిథమ్ (Algebra) ఎందుకున్న పరిష్కరణ సంఖ్యాలను కార్యకరమైన సమస్యలను విడుదల చేయడానికి ఉంటుంది. అల్గారిథమ్ �,4.709
+Q017,algorithm,education,Hindi,एल्गोरिदम क्या है?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,"एल्गोरिदम एक संशोधन विधि है जो एक मानवीय अभिक्रिया के लिए एक तरीका प्रदान करता है। इसे आपको एक उचित रूप से कहा जा सकता है कि ""एल्गोरिदम"" एक बुनियादी और चिह्नित व",4.737
+Q017,algorithm,education,Tamil,அல்காரிதம் என்றால் என்ன?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,"""அல்காரிதம்"" இது செப்டாம் மாதவுகளில் படியும் ஒரு நிலங்கள் அழைக்கும் வீட்டு உறுப்பு. இது 20-30 ஜூன் மாதவுகளில் ஏற்பட்ட நிலங்கள் உறுப்பு ஆகும்",5.701
+Q018,data_structure,education,English,What is a data structure?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,"A data structure is a way of organizing and storing data so that it can be accessed or manipulated efficiently. It is a specific format for arranging information to support efficient access and modification of data. Data structures allow programmers to store related pieces of data together in a logical manner, making it easier to manage large amounts of information.
+
+There are many different types of data structures, each with its own strengths and weaknesses depending on the specific needs of the application. Some common examples include arrays, linked lists, stacks, queues, trees, graphs, hash tables, and dictionaries.
+
+Data structures play a crucial role in computer science as they enable developers to solve complex problems more effectively by providing an organized framework for handling data. They help optimize performance, reduce memory usage, and",4.813
+Q018,data_structure,education,Telugu,డేటా స్ట్రక్చర్ అంటే ఏమిటి?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,"డేటా స్ట్రక్చర్ (Data Science) ఎందుకంటే ఒక ప్రజలోని విద్యావ్యాపీణి కాబట్త, ఈ ప్రజలోని జెంటుగా ఉన్న గ్రామంలోని నిష",5.244
+Q018,data_structure,education,Hindi,डेटा स्ट्रक्चर क्या है?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,"डेटा स्ट्रक्चर एक मानवीय विशेषता होती है जो डेटा के प्रमुख रूप से अनुसंधान करने के लिए बनाई गई है। इसका उदहारण आइए तयार करें:
+
+1. डेटा स्ट्रक्चर: एक छोटे और भाषा जो",5.412
+Q018,data_structure,education,Tamil,தரவு அமைப்பு என்றால் என்ன?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,தரவு அமைப்பு (Temperature Scale) ஒரு மொழியில் கணக்கிடப்படும் இயற்சியங்களில் தரவு உறுப்பு ஆகும். இது வீழ்ந்த தரவு மற்றும் அதிக தரவு என்ற அமைப்புகளை விளையாடும் �,4.751
+Q019,probability,education,English,What is probability?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.","Probability is a measure of the likelihood that an event will occur. It is quantified as a number between 0 and 1, where 0 indicates impossibility and 1 indicates certainty. The higher the probability of an event, the more likely it is to happen. For example, the probability of rolling a six on a fair die is 1/6 or approximately 0.167 (or 16.7%).",3.18
+Q019,probability,education,Telugu,సంభావ్యత అంటే ఏమిటి?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.","""సంభావ్యత"" ఎందుకొని ఒక పదాలుగా ""సంభావ్యత"" నుండి ఉంటుంది. ఈ పదాన్ని కోసం వచ్చారు:
+
+1. సంభావ్యత: ఆ పదాన్ని త�",5.514
+Q019,probability,education,Hindi,प्रायिकता क्या है?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.","प्रायिकता एक संदर्भीय अवधारणा होती है जो वह प्राथमिकता और उच्चता के माध्यम से दिखाती है। इसका मुख्य उद्देश्य निम्नलिखित है:
+
+1. बातचीत: आपको एक गणना करने की आवश्यक",4.785
+Q019,probability,education,Tamil,நிகழ்தகவு என்றால் என்ன?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.","""நிகழ்தகவு"" இது ""Nikazhathavu"" மற்றும் பெருமணி அல்லது சூட்டு விளையாட்டு உருவாகும். இது ஒரு பொருளங்கள் மற்றும் போர் பெற்ற போது போது ஏற்பட்ட நிகழ்�",5.515
+Q020,operating_system,education,English,What is an operating system?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,"An operating system (OS) is a software program that manages computer hardware resources and provides common services for computer programs. It acts as an interface between users and the underlying hardware of a computer or other electronic device.
+
+Key features of an operating system include:
+
+1. Booting: Starting up the computer.
+2. Memory management: Allocating memory to applications.
+3. Device drivers: Interfacing with hardware devices.
+4. File systems: Organizing data storage.
+5. User interfaces: Providing ways for users to interact with the OS.
+6. Process management: Managing tasks running on the system.
+7. Security: Protecting against unauthorized access and attacks.
+
+Operating systems come in various types such as:
+- Single-user desktop operating systems like Windows and",5.158
+Q020,operating_system,education,Telugu,ఆపరేటింగ్ సిస్టమ్ అంటే ఏమిటి?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,"ఆపరేటింగ్ సిస్టమ్ ఎందుకంటే ఒక వైద్య కాల్చరిక సమాధానం, జీవితం మరియు ఉత్థానం లో తెలియబడించడానికి నిర్",4.793
+Q020,operating_system,education,Hindi,ऑपरेटिंग सिस्टम क्या है?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,ऑपरेटिंग सिस्टम एक मानवीय अनुसंधान जो विशेष तत्वों के लिए आवश्यक प्रणाली को बनाकर उन्हें इस्तेमाल करने के लिए गठबंधित करता है। यह एक विभिन्न विधि और विचारों का �,5.83
+Q020,operating_system,education,Tamil,இயங்குதளம் என்றால் என்ன?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,இயங்குதளம் இரண்டாம் உலகப் போரின் மூன்றாவது நடவடிக்கை ஆகும். அது 1962 வரை சீனாவில் தொடர்ந்து மற்றும் இந்தியாவில் தொடர்ந்து போட்டி ஹெர்ஸ்�,4.872

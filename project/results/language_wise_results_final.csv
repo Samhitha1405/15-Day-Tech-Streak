@@ -1,0 +1,5 @@
+language,total_responses,mean_semantic_similarity,mean_script_ratio,semantic_concerns,script_anomalies,answer_candidates,review_candidates,abstain_candidates
+English,20,0.874,1.0,0,0,20,0,0
+Hindi,20,0.642,0.921,5,4,12,7,1
+Tamil,20,0.128,0.943,19,1,0,19,1
+Telugu,20,0.19,0.903,19,3,0,19,1
