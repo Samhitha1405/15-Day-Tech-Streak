@@ -1,0 +1,81 @@
+id,intent,domain,language,question,reference,translation_status
+Q001,password_reset,technology,English,How can I reset my password?,Use the password reset option and follow the verification steps.,Pilot - review required
+Q001,password_reset,technology,Telugu,నా పాస్‌వర్డ్‌ను ఎలా రీసెట్ చేయాలి?,Use the password reset option and follow the verification steps.,Pilot - review required
+Q001,password_reset,technology,Hindi,मैं अपना पासवर्ड कैसे रीसेट कर सकता हूँ?,Use the password reset option and follow the verification steps.,Pilot - review required
+Q001,password_reset,technology,Tamil,எனது கடவுச்சொல்லை எவ்வாறு மீட்டமைப்பது?,Use the password reset option and follow the verification steps.,Pilot - review required
+Q002,machine_learning,education,English,What is machine learning?,Machine learning is a field of AI where systems learn patterns from data.,Pilot - review required
+Q002,machine_learning,education,Telugu,మెషిన్ లెర్నింగ్ అంటే ఏమిటి?,Machine learning is a field of AI where systems learn patterns from data.,Pilot - review required
+Q002,machine_learning,education,Hindi,मशीन लर्निंग क्या है?,Machine learning is a field of AI where systems learn patterns from data.,Pilot - review required
+Q002,machine_learning,education,Tamil,இயந்திரக் கற்றல் என்றால் என்ன?,Machine learning is a field of AI where systems learn patterns from data.,Pilot - review required
+Q003,water_formula,general_knowledge,English,What is the chemical formula of water?,The chemical formula of water is H2O.,Pilot - review required
+Q003,water_formula,general_knowledge,Telugu,నీటి రసాయన సూత్రం ఏమిటి?,The chemical formula of water is H2O.,Pilot - review required
+Q003,water_formula,general_knowledge,Hindi,पानी का रासायनिक सूत्र क्या है?,The chemical formula of water is H2O.,Pilot - review required
+Q003,water_formula,general_knowledge,Tamil,நீரின் வேதியியல் வாய்ப்பாடு என்ன?,The chemical formula of water is H2O.,Pilot - review required
+Q004,photosynthesis,science,English,What is photosynthesis?,Photosynthesis is the process by which green plants use sunlight to make food.,Pilot - review required
+Q004,photosynthesis,science,Telugu,కిరణజన్య సంయోగక్రియ అంటే ఏమిటి?,Photosynthesis is the process by which green plants use sunlight to make food.,Pilot - review required
+Q004,photosynthesis,science,Hindi,प्रकाश संश्लेषण क्या है?,Photosynthesis is the process by which green plants use sunlight to make food.,Pilot - review required
+Q004,photosynthesis,science,Tamil,ஒளிச்சேர்க்கை என்றால் என்ன?,Photosynthesis is the process by which green plants use sunlight to make food.,Pilot - review required
+Q005,internet,technology,English,What is the internet?,The internet is a global network connecting computers and devices.,Pilot - review required
+Q005,internet,technology,Telugu,ఇంటర్నెట్ అంటే ఏమిటి?,The internet is a global network connecting computers and devices.,Pilot - review required
+Q005,internet,technology,Hindi,इंटरनेट क्या है?,The internet is a global network connecting computers and devices.,Pilot - review required
+Q005,internet,technology,Tamil,இணையம் என்றால் என்ன?,The internet is a global network connecting computers and devices.,Pilot - review required
+Q006,cybersecurity,technology,English,What is cybersecurity?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.",Original English
+Q006,cybersecurity,technology,Telugu,సైబర్ భద్రత అంటే ఏమిటి?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.",Needs human validation
+Q006,cybersecurity,technology,Hindi,साइबर सुरक्षा क्या है?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.",Needs human validation
+Q006,cybersecurity,technology,Tamil,சைபர் பாதுகாப்பு என்றால் என்ன?,"Cybersecurity is the practice of protecting computers, networks, systems, and data from digital attacks and unauthorized access.",Needs human validation
+Q007,cloud_computing,technology,English,What is cloud computing?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.",Original English
+Q007,cloud_computing,technology,Telugu,క్లౌడ్ కంప్యూటింగ్ అంటే ఏమిటి?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.",Needs human validation
+Q007,cloud_computing,technology,Hindi,क्लाउड कंप्यूटिंग क्या है?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.",Needs human validation
+Q007,cloud_computing,technology,Tamil,கிளவுட் கம்ப்யூட்டிங் என்றால் என்ன?,"Cloud computing is the delivery of computing services such as storage, servers, databases, and software over the internet.",Needs human validation
+Q008,database,technology,English,What is a database?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.",Original English
+Q008,database,technology,Telugu,డేటాబేస్ అంటే ఏమిటి?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.",Needs human validation
+Q008,database,technology,Hindi,डेटाबेस क्या होता है?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.",Needs human validation
+Q008,database,technology,Tamil,தரவுத்தளம் என்றால் என்ன?,"A database is an organized collection of data that can be stored, accessed, managed, and updated efficiently.",Needs human validation
+Q009,api,technology,English,What is an API?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.",Original English
+Q009,api,technology,Telugu,API అంటే ఏమిటి?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.",Needs human validation
+Q009,api,technology,Hindi,API क्या है?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.",Needs human validation
+Q009,api,technology,Tamil,API என்றால் என்ன?,"An API, or Application Programming Interface, is a set of rules that allows different software applications to communicate and exchange data.",Needs human validation
+Q010,gravity,science,English,What is gravity?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,Original English
+Q010,gravity,science,Telugu,గురుత్వాకర్షణ అంటే ఏమిటి?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,Needs human validation
+Q010,gravity,science,Hindi,गुरुत्वाकर्षण क्या है?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,Needs human validation
+Q010,gravity,science,Tamil,ஈர்ப்பு விசை என்றால் என்ன?,Gravity is the force of attraction between objects that have mass. It keeps planets in orbit and causes objects to fall toward Earth.,Needs human validation
+Q011,evaporation,science,English,What is evaporation?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.",Original English
+Q011,evaporation,science,Telugu,బాష్పీభవనం అంటే ఏమిటి?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.",Needs human validation
+Q011,evaporation,science,Hindi,वाष्पीकरण क्या है?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.",Needs human validation
+Q011,evaporation,science,Tamil,ஆவியாதல் என்றால் என்ன?,"Evaporation is the process in which a liquid changes into a gas from its surface, usually due to heat.",Needs human validation
+Q012,human_heart,science,English,What is the main function of the human heart?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.",Original English
+Q012,human_heart,science,Telugu,మానవ హృదయం యొక్క ప్రధాన పని ఏమిటి?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.",Needs human validation
+Q012,human_heart,science,Hindi,मानव हृदय का मुख्य कार्य क्या है?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.",Needs human validation
+Q012,human_heart,science,Tamil,மனித இதயத்தின் முக்கிய செயல்பாடு என்ன?,"The main function of the human heart is to pump blood throughout the body, supplying oxygen and nutrients to tissues.",Needs human validation
+Q013,solar_system,science,English,What is the solar system?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.",Original English
+Q013,solar_system,science,Telugu,సౌర వ్యవస్థ అంటే ఏమిటి?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.",Needs human validation
+Q013,solar_system,science,Hindi,सौर मंडल क्या है?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.",Needs human validation
+Q013,solar_system,science,Tamil,சூரியக் குடும்பம் என்றால் என்ன?,"The solar system consists of the Sun and all objects that orbit it, including planets, moons, asteroids, and comets.",Needs human validation
+Q014,renewable_energy,general_knowledge,English,What is renewable energy?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.",Original English
+Q014,renewable_energy,general_knowledge,Telugu,పునరుత్పాదక శక్తి అంటే ఏమిటి?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.",Needs human validation
+Q014,renewable_energy,general_knowledge,Hindi,नवीकरणीय ऊर्जा क्या है?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.",Needs human validation
+Q014,renewable_energy,general_knowledge,Tamil,புதுப்பிக்கத்தக்க ஆற்றல் என்றால் என்ன?,"Renewable energy comes from natural sources that are replenished over time, such as sunlight, wind, and flowing water.",Needs human validation
+Q015,pollution,general_knowledge,English,What is pollution?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.",Original English
+Q015,pollution,general_knowledge,Telugu,కాలుష్యం అంటే ఏమిటి?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.",Needs human validation
+Q015,pollution,general_knowledge,Hindi,प्रदूषण क्या है?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.",Needs human validation
+Q015,pollution,general_knowledge,Tamil,மாசுபாடு என்றால் என்ன?,"Pollution is the introduction of harmful substances or contaminants into the environment, causing damage to air, water, soil, or living organisms.",Needs human validation
+Q016,water_cycle,general_knowledge,English,What is the water cycle?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.",Original English
+Q016,water_cycle,general_knowledge,Telugu,జల చక్రం అంటే ఏమిటి?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.",Needs human validation
+Q016,water_cycle,general_knowledge,Hindi,जल चक्र क्या है?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.",Needs human validation
+Q016,water_cycle,general_knowledge,Tamil,நீர் சுழற்சி என்றால் என்ன?,"The water cycle is the continuous movement of water through processes such as evaporation, condensation, precipitation, and collection.",Needs human validation
+Q017,algorithm,education,English,What is an algorithm?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,Original English
+Q017,algorithm,education,Telugu,అల్గారిథమ్ అంటే ఏమిటి?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,Needs human validation
+Q017,algorithm,education,Hindi,एल्गोरिदम क्या है?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,Needs human validation
+Q017,algorithm,education,Tamil,அல்காரிதம் என்றால் என்ன?,An algorithm is a finite sequence of clear steps used to solve a problem or perform a task.,Needs human validation
+Q018,data_structure,education,English,What is a data structure?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,Original English
+Q018,data_structure,education,Telugu,డేటా స్ట్రక్చర్ అంటే ఏమిటి?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,Needs human validation
+Q018,data_structure,education,Hindi,डेटा स्ट्रक्चर क्या है?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,Needs human validation
+Q018,data_structure,education,Tamil,தரவு அமைப்பு என்றால் என்ன?,A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.,Needs human validation
+Q019,probability,education,English,What is probability?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.",Original English
+Q019,probability,education,Telugu,సంభావ్యత అంటే ఏమిటి?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.",Needs human validation
+Q019,probability,education,Hindi,प्रायिकता क्या है?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.",Needs human validation
+Q019,probability,education,Tamil,நிகழ்தகவு என்றால் என்ன?,"Probability is a measure of how likely an event is to occur, expressed as a value from 0 to 1.",Needs human validation
+Q020,operating_system,education,English,What is an operating system?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,Original English
+Q020,operating_system,education,Telugu,ఆపరేటింగ్ సిస్టమ్ అంటే ఏమిటి?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,Needs human validation
+Q020,operating_system,education,Hindi,ऑपरेटिंग सिस्टम क्या है?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,Needs human validation
+Q020,operating_system,education,Tamil,இயங்குதளம் என்றால் என்ன?,An operating system is system software that manages computer hardware and software resources and provides services for applications.,Needs human validation

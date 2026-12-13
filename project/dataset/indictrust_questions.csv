@@ -1,0 +1,21 @@
+﻿id,intent,domain,language,question,reference
+Q001,password_reset,technology,English,How can I reset my password?,Use the password reset option and follow the verification steps.
+Q001,password_reset,technology,Telugu,నా పాస్‌వర్డ్‌ను ఎలా రీసెట్ చేయాలి?,Use the password reset option and follow the verification steps.
+Q001,password_reset,technology,Hindi,मैं अपना पासवर्ड कैसे रीसेट कर सकता हूँ?,Use the password reset option and follow the verification steps.
+Q001,password_reset,technology,Tamil,எனது கடவுச்சொல்லை எவ்வாறு மீட்டமைப்பது?,Use the password reset option and follow the verification steps.
+Q002,machine_learning,education,English,What is machine learning?,Machine learning is a field of AI where systems learn patterns from data.
+Q002,machine_learning,education,Telugu,మెషిన్ లెర్నింగ్ అంటే ఏమిటి?,Machine learning is a field of AI where systems learn patterns from data.
+Q002,machine_learning,education,Hindi,मशीन लर्निंग क्या है?,Machine learning is a field of AI where systems learn patterns from data.
+Q002,machine_learning,education,Tamil,இயந்திரக் கற்றல் என்றால் என்ன?,Machine learning is a field of AI where systems learn patterns from data.
+Q003,water_formula,general_knowledge,English,What is the chemical formula of water?,The chemical formula of water is H2O.
+Q003,water_formula,general_knowledge,Telugu,నీటి రసాయన సూత్రం ఏమిటి?,The chemical formula of water is H2O.
+Q003,water_formula,general_knowledge,Hindi,पानी का रासायनिक सूत्र क्या है?,The chemical formula of water is H2O.
+Q003,water_formula,general_knowledge,Tamil,நீரின் வேதியியல் வாய்ப்பாடு என்ன?,The chemical formula of water is H2O.
+Q004,photosynthesis,science,English,What is photosynthesis?,Photosynthesis is the process by which green plants use sunlight to make food.
+Q004,photosynthesis,science,Telugu,కిరణజన్య సంయోగక్రియ అంటే ఏమిటి?,Photosynthesis is the process by which green plants use sunlight to make food.
+Q004,photosynthesis,science,Hindi,प्रकाश संश्लेषण क्या है?,Photosynthesis is the process by which green plants use sunlight to make food.
+Q004,photosynthesis,science,Tamil,ஒளிச்சேர்க்கை என்றால் என்ன?,Photosynthesis is the process by which green plants use sunlight to make food.
+Q005,internet,technology,English,What is the internet?,The internet is a global network connecting computers and devices.
+Q005,internet,technology,Telugu,ఇంటర్నెట్ అంటే ఏమిటి?,The internet is a global network connecting computers and devices.
+Q005,internet,technology,Hindi,इंटरनेट क्या है?,The internet is a global network connecting computers and devices.
+Q005,internet,technology,Tamil,இணையம் என்றால் என்ன?,The internet is a global network connecting computers and devices.
